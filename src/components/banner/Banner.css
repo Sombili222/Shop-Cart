@@ -1,0 +1,39 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.banner{
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper{
+    display: flex;
+    justify-content: space-between;
+background-color: rgb(211, 209, 209);
+/* align-items: center; */
+padding: 20px 100px;
+/* margin-top: 20px; */
+min-height: 200px;
+margin-top: 60px;
+/* width: 980px; */
+
+
+}
+.wrapper h2{
+    font-size: 40px;
+    color: rgb(112, 112, 193);
+}
+
+.wrapper button{
+    background-color: rgb(112, 112, 193);
+    padding: 9px 16px;
+    border: none;
+    border-radius: 30px;
+}
+
+.banner-img{
+    width: 200px;
+}

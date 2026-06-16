@@ -1,0 +1,84 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+nav{
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 30px;
+    border-bottom: 1px solid #e8e8e8;
+    position: fixed;
+    min-width: 100vw;
+    top: 0;
+    height: 60px;
+    
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1rem;
+    font-weight: 400; 
+}
+.img{
+    width: 30px;
+    height:30px;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    gap: 17px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-size: smaller;
+}
+
+ul a:hover{
+    color: rgb(240, 211, 172);
+}
+
+.search{
+    position: relative;
+}
+
+.search input{
+    background-color: rgb(240, 238, 231);
+    border: none;
+    outline: none;
+    width: 300px;
+    padding: 5px 30px;
+    border-radius: 20px;
+    font-size: medium;
+}
+
+.search i{
+    position: absolute;
+    /* we are positioning it absolute to the position on its relative container. hence to the right of the input container not its own. */
+    right: 25px;
+     top: 5px;
+}
+
+.btns{
+    display: flex;
+    gap: 20px;
+}
+
+.action{
+    background-color: white;
+    color: black;
+    border: none;
+    
+}
+.action i{
+font-size: 20px;
+}

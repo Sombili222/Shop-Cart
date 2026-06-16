@@ -1,0 +1,124 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.content{
+    background-color: #ffffff;
+    padding: 20px;
+}
+.dropdowns{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    position: relative;
+    /* padding: 10px 20px; */
+}
+.menu{
+    position: absolute;
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 6px 10px;
+    top: 110%;
+}
+
+.filter-btn{
+    display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 20px;
+  background-color: rgb(211, 209, 209);
+  font-size: 13px;
+  color: #374151;
+}
+.menu p{
+    font-size: 13px;
+  color: #374151;
+}
+
+.section-title{
+    font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  display: flex;
+}
+
+.pdt-wrap{
+    border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #ffffff;
+  transition: box-shadow 0.2s;
+  
+}
+
+.img-wrap{
+
+    position: relative;
+  background-color: #f9fafb;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.img-wrap i{
+    position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: #9ca3af;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+}
+
+.pdt-card{
+    display: flex;
+    gap: 20px;
+}
+.pdt-img{
+    max-height: 160px;
+
+}
+.pdt-info{
+    display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+.pdt-info h2{
+    font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+  line-height: 1.3;
+  margin-left: 10px;
+}
+.rating{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.add-to-cart-btn {
+  /* width: 100%; */
+  padding: 6px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 16px;
+  background-color: rgb(211, 209, 209);
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+  margin-top: 10px;
+}
